@@ -64,7 +64,23 @@ INV = [
  ("5-01","Downloads","2026-10-26 JLCPCB 8322107A2026102314246516.pdf","2026-10-26","JLCPCB","SMT026102361018-Y9",rp(16.51),rp(26.92),0,rp(-11.90),0,0,0,0,rp(31.53)),
  ("5-02","Downloads","2026-11-01 FedEx import tax AWB 879182532980.pdf","2026-11-01","FedEx (import duty + tax)","AWB 879182532980",176849,0,0,0,0,0,0,0,176849),
  ("5-03","Downloads","2026-11-04 Beaux Button Indonesia QRS1446982643.pdf","2026-11-04","Beaux Button Indonesia (3D print shop)","QRS1446982643",1416800,0,0,0,0,0,0,0,1416800),
+ ("5-04","Downloads","2026-10-24 Beaux Button Indonesia QRS1377764411.pdf","2026-10-24","Beaux Button Indonesia (3D print shop)","QRS1377764411",75900,0,0,0,0,0,0,0,75900),
+ ("5-05","Downloads","2026-11-04 Beaux Button Indonesia QRS1444888468.pdf","2026-11-04","Beaux Button Indonesia (3D print shop)","QRS1444888468",51700,0,0,0,0,0,0,0,51700),
+ ("5-06","Downloads","2026-11-06 Polaris CNC Laser Cutting TRF1710152248.pdf","2026-11-06","Polaris CNC Laser Cutting (Bali)","TRF1710152248",75000,0,0,0,0,0,0,0,75000),
+ ("5-07","Downloads","2026-11-08 Paxel print shipping (screenshot).pdf","2026-11-08","Paxel (courier)","(not shown)",158000,0,0,0,0,2500,0,3160,163660),
+ ("7-01","Invoice 4","2026-11-07 Sumber Electric 88 261107N144JW7X.pdf","2026-11-07","Sumber Electric 88 (Shopee)","261107N144JW7X",42999,3000,0,0,0,0,0,924,46923),
+ ("7-02","Invoice 4","2026-11-07 Karya Mandiri Bali 261107N144JW7W.pdf","2026-11-07","Karya Mandiri Bali (Shopee)","261107N144JW7W",23776,0,0,-1159,0,0,0,454,23071),
+ ("7-03","Invoice 4","2026-11-07 Jaya Abadi 88888 261107N144JW7V.pdf","2026-11-07","Jaya Abadi 88888 (Shopee)","261107N144JW7V",28000,3000,0,0,0,0,0,622,31622),
+ ("8-01","Invoice 4","2026-11-07 Promo Hardware 261107N3CACQFR.pdf","2026-11-07","Promo Hardware (Shopee)","261107N3CACQFR",24300,0,0,-4000,0,0,0,2000,22300),
+ ("8-02","Invoice 4","2026-11-07 LIFE HABITS 587030274754119103.pdf","2026-11-07","LIFE HABITS","587030274754119103",22042,12500,-12500,-1763,0,300,1000,1000,22579),
+ ("8-03","Invoice 4","2026-11-08 King Wijaya Elektronik 587047777375061439.pdf","2026-11-08","King Wijaya Elektronik","587047777375061439",54000,24000,-14000,-1350,0,500,1000,1000,65150),
+ ("8-04","Invoice 4","2026-11-08 CARISAJA.ID 261108R324YX49.pdf","2026-11-08","CARISAJA.ID (Shopee)","261108R324YX49",12800,0,0,-1332,0,0,0,2000,13468),
+ ("8-05","Invoice 4","2026-11-10 jwe.acc.bali 261110UXNJFBE6.pdf","2026-11-10","jwe.acc.bali (Shopee)","261110UXNJFBE6",9999,0,0,0,0,0,0,2000,11999),
+ ("8-06","Invoice 4","2026-11-10 mechanistorebali88 261110VY6BPJ4E.pdf","2026-11-10","mechanistorebali88 (Shopee)","261110VY6BPJ4E",23000,1000,0,-4000,0,0,0,2000,22000),
+ ("8-07","Invoice 4","2026-11-11 Juragan Remot 2611112JFTTP1D.pdf","2026-11-11","Juragan Remot (Shopee)","2611112JFTTP1D",25000,3000,0,-4000,0,0,0,2000,26000),
+ ("8-08","Invoice 4","2026-11-12 Alat Listrik Onlen 587133044141360575.pdf","2026-11-12","Alat Listrik Onlen","587133044141360575",50750,45000,-45000,0,0,600,0,1000,52350),
  ("6-01","Manual","(no receipt; from the user)","","Anthropic (Claude Pro)","2 months",750000,0,0,0,0,0,0,0,750000),
+ ("6-02","Manual","(no receipt; from the user)","2026-11-06","Polaris CNC Laser Cutting (Bali)","Deck delivery",15000,0,0,0,0,0,0,0,15000),
 ]
 # (invoice, item, qty, unit Rp, pcs per unit, key, use)
 IT = [
@@ -156,6 +172,28 @@ IT = [
  ("5-01","Motion board PCBA, 5 boards (rbg3-motion, USD 16.51)",1,rp(16.51),5,"pcb","Motion board; 4 spares"),
  ("5-02","Import duty + taxes on the JLCPCB boards (FedEx, bank transfer)",1,176849,1,"import_tax","PCB import"),
  ("5-03","3D printing, rig parts (PETG, QRIS payment)",1,1416800,1,"print","Rig printed parts: 3 caddies, 2 bay shelves, no dummies"),
+ ("5-04","3D printing, fit test 1 hole coupon (QRIS payment)",1,75900,1,"print","Fit test 1: printed hole sizes"),
+ ("5-05","3D printing, fit test 2 coupon (QRIS payment)",1,51700,1,"print","Fit test 2"),
+ ("5-06","Laser cutting, deck, 5 mm plywood (bank transfer)",1,75000,1,"deck","Robot deck, cad/DXF/robot/deck.dxf"),
+ ("5-07","Shipping of the printed parts, Bekasi to Kuta (Paxel Nextday, Large, QRIS)",1,158000,1,"print","Rig printed parts from Beaux Button (5-03)"),
+ ("7-01","Wire stripper / crimper / screw cutter (tang dekrustasi kabel)",1,42999,1,"tools","Wiring, screw cutting"),
+ ("7-02","Steel ruler 30 cm (Montana)",1,3866,1,"tools","Measuring"),
+ ("7-02","Precision screwdriver set Joyko SCD-7502, 6 pcs",1,19910,1,"tools","M2 screws, terminals, buck trim pots"),
+ ("7-03","Combination spanner 8 mm (Camel)",1,12000,1,"tools","M5 nylocks, eccentric spacers"),
+ ("7-03","Hex key set 10 pcs (Vico/Hisuka)",1,16000,1,"tools","M3-M5 screws, KFL08 grub screws"),
+ ("8-01","Cable ties BELCO nylon 10 cm, yellow (pack)",2,6900,1,"wire","Harness"),
+ ("8-01","Cable ties BELCO nylon 20 cm, yellow (pack)",1,10500,1,"wire","Harness"),
+ ("8-02","Spiral wrap 10 mm x 8 m, HPS-60 black",1,22042,1,"wire","Moving harness over Z and Y"),
+ ("8-03","Flux Amtech 10 cc",2,8000,1,"tools","Soldering"),
+ ("8-03","Inline fuse holder 5x20 with leads",3,3000,1,"fuse","3 A fuse after the 16.8 V buck"),
+ ("8-03","DC jack pigtail, female",3,3000,1,"dcjack","24 V adapter plug to the XL4015 input"),
+ ("8-03","Glass fuse 5x20 mm 3 A",10,2000,1,"fuse","For the fuse holder; spares"),
+ ("8-04","Electrical tape, black",1,12800,1,"tape","Wiring"),
+ ("8-05","Multimeter test leads",1,9999,1,"tools","Board bring-up checks"),
+ ("8-06","Isopropyl alcohol 100 ml",1,23000,1,"tools","Flux cleaning"),
+ ("8-07","Bubble wrap (per metre)",2,12500,1,"packing","Packing"),
+ ("8-08","Junction box Durados 220 x 150 x 120, IP55, 12 holes",1,50750,1,"enclosure","Use not noted on the receipt"),
+ ("6-02","Delivery of the laser-cut deck (from the user, no receipt)",1,15000,1,"deck","Polaris to the workshop"),
  ("6-01","Claude Pro subscription, 2 months",1,750000,1,"claude","Design, CAD, firmware, docs"),
 ]
 # (key, item, need, unit, note) - rig needs from the CAD fastener model + rig page
@@ -217,20 +255,7 @@ NEED = [
  ("ins_m5","M5 x 8 insert",10,"pcs",""),
 ]
 TODO = [
- ("Heat-shrink 2 / 3 / 6 mm + cable ties",1,25000,"Wiring (local shop)"),
- ("Laser-cut deck (quoted, not paid yet)",1,75000,"Polaris Laser Bali, cad/DXF/robot/deck.dxf"),
- ("Steel ballast ~0.9 kg (flat bar / washers) + epoxy",1,50000,"Bolted into the 2 moving caddies, ~450 g each (no dummy drives)"),
- ("Print shipping, Paxel L, Bekasi to Kuta (estimate from the user)",1,157000,"3D-printed parts, 35 x 30 x 25 cm box"),
- ("Inline fuse holder 5x20 (min. order 3)",3,3000,"3 A fuse after the 16.8 V buck (review 6 Nov). Tokopedia cart: King Wijaya, Denpasar"),
- ("Glass fuse 5x20 mm 3 A (min. order 10)",10,1940,"For the fuse holder; spares. King Wijaya"),
- ("DC jack pigtail, female (min. order 3)",3,2910,"24 V adapter plug to the XL4015 input. King Wijaya"),
- ("Drill bit 2 mm (min. order 3)",3,3880,"Servo horn holes. King Wijaya"),
- ("HSS drill 7.2 mm (YG1)",1,46391,"Opens the 7.7 eccentric holes (print ~7.05) to 7.2. Podomoro Teknik, Bekasi"),
- ("Servo extension F-M 50 cm",2,7566,"Fingers ride Y on Z; the F-F jumpers can't extend servo plugs. My Aladin, Bekasi"),
- ("Spiral wrap 10 mm x 8 m",1,21381,"Moving harness over Z and Y. Life Habits, Denpasar"),
- ("Perfboard backup kit for the motion board",1,50000,"Only built if the PCB fails bring-up. Tokopedia King Wijaya (Denpasar), "
-  "~Rp45,100: perfboard 9x15, 100 uF/35 V x2, 470 uF/35 V x2, female header 1x40 x3. Local shop: resistors 1k x6, 10k x10, "
-  "100k, 330R x2 (18k replaced by a 110k/20k divider, VMOT_DIVIDER = 6.5) and a male header"),
+ ("Breadboard, medium (replaces the one borrowed from a friend)",1,32000,"Tokopedia checkout 22 Nov, not paid yet: Nangka Elektronik, Rp30,000 + Rp2,000 fees, free shipping (arrives 24-26 Nov)"),
 ]
 
 wb = Workbook()
@@ -331,7 +356,7 @@ B.cell(k + 1, 4, f"=SUM(D2:D{k})").number_format = RP; B.cell(k + 1, 4).font = B
 B.cell(k + 2, 1, "3D printing: paid 4 Nov (Invoices 5-03), nothing left to pay")
 B.cell(k + 2, 4, 0).font = BLUE; B.cell(k + 2, 4).number_format = RP
 B.cell(k + 2, 5, "Paid Rp1,416,800 vs the Rp1,380,500 estimate (=(1383-133-88+93)*1100). Shop quote 4 Nov: PETG 1,383 g at Rp1,100/g + PLA 524 g at Rp999/g (Rp2,044,776). Cut to 3 caddies (-133 g), "
-       "2 bay shelves (-88 g), no PLA dummy drives; + z_carriage ~93 g (estimate, missing from the quote). Coupon paid separately")
+       "2 bay shelves (-88 g), no PLA dummy drives; + z_carriage ~93 g (estimate, missing from the quote). Coupons: Invoices 5-04, 5-05")
 B.cell(k + 4, 1, "Estimates from the rig page and docs/rig-order.md; check prices before paying.").font = Font(name=F, italic=True)
 
 # Summary content
@@ -346,12 +371,13 @@ rows = [
  ("Total paid (Rp)", f"=Invoices!O{t}", RP),
  ("  of which folder Invoice + Invoice 2 (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Invoice")+SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Invoice 2")', RP),
  ("  of which folder Invoice 3 (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Invoice 3")', RP),
- ("  of which loose in Downloads (3-4 Nov, JLCPCB, FedEx, print) (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Downloads")', RP),
+ ("  of which folder Invoice 4 (7-12 Nov: tools, wiring, fuses, box) (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Invoice 4")', RP),
+ ("  of which loose in Downloads (24 Oct-8 Nov: JLCPCB, FedEx, print + shipping, coupons, laser cut) (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Downloads")', RP),
  ("  of which entered by hand, no receipt (Rp)", f'=SUMIFS(Invoices!O2:O{n},Invoices!B2:B{n},"Manual")', RP),
  ("", None, None),
  ("Still to buy, estimate (Rp)", f"='Still to buy'!D{k+1}", RP),
  ("3D printing still to pay (paid: Invoices 5-03) (Rp)", f"='Still to buy'!D{k+2}", RP),
- ("Rig total, estimate (Rp)", "=B8+B14+B15", RP),
+ ("Rig total, estimate (Rp)", "=B8+B15+B16", RP),
  ("", None, None),
  ("Rig check: items missing", f"=COUNTIF('Rig check'!F2:F{rc_last},\"MISSING\")", "0"),
  ("Rig check: items short", f"=COUNTIF('Rig check'!F2:F{rc_last},\"SHORT\")", "0"),
@@ -362,7 +388,7 @@ for i, (a, f, fmt) in enumerate(rows, 3):
     if f is not None:
         c = S.cell(i, 2, f); c.font = GREEN if "!" in f else BLK
         if fmt: c.number_format = fmt
-for i in (8, 16): S.cell(i, 1).font = BOLD; S.cell(i, 2).font = Font(name=F, bold=True, color="008000" if i == 8 else "000000")
+for i in (8, 17): S.cell(i, 1).font = BOLD; S.cell(i, 2).font = Font(name=F, bold=True, color="008000" if i == 8 else "000000")
 
 N = wb.create_sheet("Notes")
 N.column_dimensions["A"].width = 120
@@ -391,9 +417,24 @@ notes = [
  "    Landed cost of the motion boards = JLCPCB total + this bill.",
  "12. Claude Pro, 2 months, Rp750,000: entered by hand from the user (folder 'Manual'), no receipt in Downloads.",
  "13. 3D printing (4 Nov, QRIS to Beaux Button Indonesia, Bekasi): Rp1,416,800 for the rig parts, cut to 3 caddies and 2 bay shelves,",
- "    no PLA dummy drives. The hole coupon was paid separately before. Shipping to Bali is on Still to buy.",
+ "    no PLA dummy drives. The fit-test coupons are separate (note 15). Shipping to Bali: Invoices 5-07 (note 20).",
  "14. Bosch 12 V relay (Putra jaya autopart, order 586916367026062783, Rp38,400, 2 Nov) was cancelled and is left out. The E-stop NC",
  "    contact is wired straight in series with VMOT (under 2 A at 12-16.8 V, wire >= 0.5 mm2). The receipt stays in the invoices folder.",
+ "15. Same print shop, QRIS: fit test 1 hole coupon Rp75,900 (24 Oct) and fit test 2 coupon Rp51,700 (4 Nov), Invoices 5-04 and 5-05.",
+ "16. Laser-cut deck, 5 mm plywood (triplek): Rp75,000 by BCA transfer to Polaris CNC Laser Cutting, 6 Nov (Invoices 5-06).",
+ "    Delivery of the deck Rp15,000, entered by hand from the user (Invoices 6-02, no receipt).",
+ "17. Tools, 3 Shopee orders on 7 Nov (Invoices 7-01 to 7-03): first entered from a screenshot, now from the real Shopee receipts",
+ "    (folder Invoice 4). Same totals; the fees are now split out. The screenshot PDF stays in the invoices folder.",
+ "18. Folder Invoice 4 (iCloud Drive, 22 Nov): 17 different receipts, checked by file hash and order number. 6 were already counted",
+ "    (4-03 to 4-08, 3 Nov), 3 are the 7 Nov Shopee tools (7-01 to 7-03), 8 are new (8-01 to 8-08, 7-12 Nov, Rp235,846).",
+ "    Re-downloads ('PDF document N' and 'marketplace N' copies) were counted once. On Shopee receipts the shop voucher",
+ "    (Diskon Voucher Toko) and Shopee voucher both go in Platform voucher, and Biaya Layanan in Service fee.",
+ "19. Bought from Still to buy: fuse holders, 3 A fuses, DC jacks (8-03), spiral wrap (8-02), cable ties (8-01).",
+ "20. Paxel shipping of the printed parts, Bekasi to Kuta: paid 8 Nov by QRIS, delivered 10 Nov. Nextday Rp158,000 + insurance Rp2,500",
+ "    + admin fee Rp3,160 = Rp163,660 (estimate was Rp157,000). From an app screenshot cropped to the payment part (the delivery photo",
+ "    and GPS are cut off); no order number shown.",
+ "21. After the final (22 Nov): the rest of Still to buy (perfboard kit, ballast, drills, heat-shrink, servo extensions)",
+ "    was not bought and is dropped. Only the replacement breadboard is left.",
 ]
 for i, s in enumerate(notes, 1):
     N.cell(i, 1, s).font = BOLD if i == 1 else BLK
